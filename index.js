@@ -23,7 +23,7 @@ const cyberSourceConfig = {
   authenticationType: "http_signature",
   merchantID: process.env.CYBS_MERCHANT_ID,
   merchantKeyId: process.env.CYBS_KEY_ID,
-  merchantsecretKey: process.env.CYBS_SECRET_KEY,
+  merchantSecretKey: process.env.CYBS_SECRET_KEY,
   runEnvironment: process.env.CYBS_HOST,
   logConfiguration: {
     enableLog: true,
